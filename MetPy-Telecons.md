@@ -1,0 +1,1 @@
+Every other week MetPy developers hold a teleconference to discuss progress, open issues and pull requests, and plan the action items for the next development sprint. Notes from these calls are archived here for reference.
