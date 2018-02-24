@@ -1,5 +1,18 @@
 Every other week MetPy developers hold a teleconference to discuss progress, open issues and pull requests, and plan the action items for the next development sprint. Notes from these calls are archived here for reference.
 
+## 2/23/18
+**Attending:** John Leeman, Ryan May, Kevin Goebbert
+
+### Planned Satellite MetPy Mondays (Kevin)
+1. CLASS data ordering
+2. Reading and interpreting the data
+3. Plotting
+
+### Higher Priority Issues
+* #650
+* #447/#
+#390 - Ryan
+
 ## 1/26/18
 **Attending:** John Leeman, Ryan May, Kevin Goebbert
 
