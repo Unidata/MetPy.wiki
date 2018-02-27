@@ -10,8 +10,8 @@ Every other week MetPy developers hold a teleconference to discuss progress, ope
 
 ### Higher Priority Issues
 * #650
-* #447/#
-#390 - Ryan
+* #447
+* #390 - Ryan
 
 ## 1/26/18
 **Attending:** John Leeman, Ryan May, Kevin Goebbert
